@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title> SNAKE GAME - Y2K</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- CRT Scanline Overlay -->
+    <div class="crt-overlay"></div>
+    
+    <div class="game-wrapper">
+        <!-- Y2K Header -->
+        <header class="y2k-header">
+            <div class="header-glow"></div>
+            <h1 class="neon-title">
+                <span class="title-char">✦</span>
+                <span class="title-char">N</span>
+                <span class="title-char">E</span>
+                <span class="title-char">O</span>
+                <span class="title-char">N</span>
+                <span class="title-char"> </span>
+                <span class="title-char">S</span>
+                <span class="title-char">N</span>
+                <span class="title-char">A</span>
+                <span class="title-char">K</span>
+                <span class="title-char">E</span>
+                <span class="title-char">✦</span>
+            </h1>
+            <div class="score-board">
+                <div class="score-item">
+                    <span class="score-label">🍒 SCORE</span>
+                    <span id="scoreDisplay" class="score-value">0</span>
+                </div>
+                <div class="score-divider"></div>
+                <div class="score-item">
+                    <span class="score-label">🏆 HIGH</span>
+                    <span id="highScoreDisplay" class="score-value">0</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Game Canvas Container -->
+        <div class="canvas-container" id="gameContainer">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            
+            <!-- Particle Canvas -->
+            <canvas id="particleCanvas" width="400" height="400"></canvas>
+            
+            <!-- Overlay -->
+            <div id="gameOverlay" class="game-overlay">
+                <div class="overlay-content">
+                    <div class="game-over-icon">💀</div>
+                    <h2 class="overlay-title">GAME OVER</h2>
+                    <p class="overlay-score">SCORE: <span id="finalScore">0</span></p>
+                    <button id="restartBtn" class="y2k-btn">
+                        <span class="btn-icon">⟳</span> PLAY AGAIN
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Swipe Hint -->
+            <div class="swipe-hint" id="swipeHint">
+                <span class="hint-arrow">👆</span>
+                <span class="hint-text">SWIPE TO MOVE</span>
+            </div>
+        </div>
+
+        <!-- Y2K Footer -->
+        <footer class="y2k-footer">
+            <div class="footer-marquee">
+                <span>⚡ Y2K EDITION • PIXEL PERFECT • NEON POWERED ⚡</span>
+            </div>
+            <p class="footer-sub">⌨️ ARROW KEYS / WASD • 📱 SWIPE TO MOVE</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
